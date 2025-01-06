@@ -17,9 +17,9 @@
 - Sonar Qube 세팅 해보기
     - https://mangkyu.tistory.com/229
 - 프론트엔드 성능 측정 툴 써보기
-    - [Server| 소나큐브 커뮤니티 무료 버전에서 PR 데코레이션](https://devocean.sk.com/blog/techBoardDetail.do?page=&boardType=undefined&query=&ID=166147&searchData=&subIndex=&searchText=&techType=&searchDataSub=&searchDataMain=&comment=#none)
+    - https://devocean.sk.com/blog/techBoardDetail.do?page=&boardType=undefined&query=&ID=166147&searchData=&subIndex=&searchText=&techType=&searchDataSub=&searchDataMain=&comment=#none
     - react profiler 성능 측정
-        - [React : performance, profiler를 통한 성능 개선 측정하기](https://keinn51.tistory.com/19)
+        - https://keinn51.tistory.com/19
 
 ### Week2(모노레포, 파트별 리팩토링)
 
@@ -65,7 +65,8 @@
 
 ### 개발 일지
 
-- TIL 모아두는 용도로
+- TIL 모아두는 용도로 활용
+- https://www.notion.so/jacky0831/173f1897cdf580b8977dc9b2ad69d040
 
 ### 스크럼
 
